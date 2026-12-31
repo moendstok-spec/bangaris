@@ -1,0 +1,29 @@
+[
+  {
+    "name": "byu_otp_web",
+    "url": "https://pidaw-app.cx.byu.id/api/v3/user-service/v6/id/en-US/WEB/signin/otp",
+    "method": "POST",
+    "body": "{\"identifier\":\"%s\",\"channel\":\"web\"}",
+    "headers": [
+      "Content-Type: application/json",
+      "Accept: application/json",
+      "Origin: https://byu.id",
+      "Referer: https://byu.id/",
+      "x-deviceid: 17987147782363978836633",
+      "x-request-id: 9cece47d-2e86-4660-a000-000000000001"
+    ]
+  },
+  {
+    "name": "tsel_otp_web",
+    "url": "https://www.telkomsel.com/api/auth/v1/tsel/otp/request",
+    "method": "POST",
+    "body": "{\"serviceType\":\"SIMPATI\",\"msisdn\":\"%s\"}",
+    "headers": [
+      "Content-Type: application/json",
+      "Accept: application/json, text/plain, */*",
+      "Origin: https://www.telkomsel.com",
+      "Referer: https://www.telkomsel.com/",
+      "device-id: 738b43ea-4309-4ab0-9b00-000000000001"
+    ]
+  }
+]
